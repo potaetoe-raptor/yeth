@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Howdy </title>
+  </head>
+  <body>
+    <div id = "intro"> 
+      <h1> Hey, I've been meaning to ask you about this Earth... </h1>
+      <button onclick ="ask()"> Next </button>
+    </div>
+
+    <div id = "question" style = "display: none;">
+      <img id = "askImg" src = "https://media1.tenor.com/m/K_E6ORTmXMoAAAAC/milk-and-mocha-love.gif" height = "250" width ="250">
+      <img id = "happyCat" style = "display: none;" src ="https://condaluna.com/assets/gifs/cat-hearts.gif" height = "250" width ="250">
+      <img id = "cryingChopper" style = "display: none;" src ="https://media.tenor.com/6w9Tbn171EYAAAAM/the-one-piece-is-real-one-piece-is-real.gif" height = "250" width ="250">
+      <h2 id = "sadd" style = "display: none"> Awwww :(</h2>
+      <h2 id = "happy" style = "display: none"> YAYYYYYY!! I LOVE YOU MORE BABYYYY!!</h2>
+      <div id = "choice">
+        <button id = "yeth" onclick="yay()" style = "display: none;"> Yes </button>
+        <button id = "naur" onclick= "sad()" style = "display:none;"> No </button>
+      </div>
+
+    </div>
+
+    <link rel = "stylesheet" href="style.css">
+    <script src = "script.js"></script>
+  </body>
+</html>
